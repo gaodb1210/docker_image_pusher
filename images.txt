@@ -3,7 +3,7 @@
 #apache/apisix-dashboard:3.0.1-alpine
 #registry.k8s.io/kwok/kwok:v0.6.1
 #registry.k8s.io/e2e-test-images/agnhost:2.32
---platform=linux/arm64 alpine:3.20.3
+#--platform=linux/arm64 alpine:3.20.3
 #--platform=linux/arm64 quay.io/brancz/kube-rbac-proxy:v0.11.0
 #--platform=linux/arm64 quay.io/prometheus-operator/prometheus-operator:v0.49.0
 #--platform=linux/arm64 grafana/grafana:8.1.1
@@ -97,5 +97,6 @@
 #--platform=linux/arm64 gcr.io/knative-releases/knative.dev/serving/cmd/controller@sha256:df24c6d3e20bc22a691fcd8db6df25a66c67498abd38a8a56e8847cb6bfb875b
 #--platform=linux/arm64 gcr.io/knative-releases/knative.dev/serving/cmd/webhook@sha256:d842f05a1b05b1805021b9c0657783b4721e79dc96c5b58dc206998c7062d9d9
 
+# molyheci/dataflow:cu124
 # molyheci/dataflow:cu124
 molyheci/dataflow:cu124
